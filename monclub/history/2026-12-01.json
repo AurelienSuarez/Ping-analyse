@@ -1,0 +1,137 @@
+{
+ "Dames 2": {
+  "up": 0.0,
+  "down": 0.01245,
+  "division": "Régionale 1 Dames"
+ },
+ "SQY 1": {
+  "up": 0.05775,
+  "down": 0.0,
+  "division": "Nationale 2 Messieurs"
+ },
+ "SQY 2": {
+  "up": 0.33345,
+  "down": 0.0,
+  "division": "Nationale 3 Messieurs"
+ },
+ "SQY 3": {
+  "up": 0.01965,
+  "down": 0.027,
+  "division": "Régionale 1 Messieurs"
+ },
+ "Dames 4": {
+  "up": 0.1313,
+  "down": 0.1514,
+  "division": "Pré-Régionale Dames"
+ },
+ "Dames 3": {
+  "up": 0.46165,
+  "down": 0.0,
+  "division": "Pré-Régionale Dames"
+ },
+ "SQY 4": {
+  "up": 1.0,
+  "down": 0.0,
+  "division": "Pré-Régionale"
+ },
+ "SQY 5": {
+  "up": 0.96625,
+  "down": 0.0,
+  "division": "Pré-Régionale"
+ },
+ "SQY 6": {
+  "up": 0.0,
+  "down": 0.0,
+  "division": "Départementale 1"
+ },
+ "SQY 7": {
+  "up": 0.0,
+  "down": 0.00815,
+  "division": "Départementale 1"
+ },
+ "SQY 8": {
+  "up": 0.03215,
+  "down": 0.0,
+  "division": "Départementale 1"
+ },
+ "SQY 11": {
+  "up": 0.3558,
+  "down": 0.0,
+  "division": "Départementale 2"
+ },
+ "SQY 9": {
+  "up": 0.01855,
+  "down": 0.0,
+  "division": "Départementale 2"
+ },
+ "SQY 10": {
+  "up": 0.0,
+  "down": 0.19935,
+  "division": "Départementale 2"
+ },
+ "SQY 18": {
+  "up": 0.8399,
+  "down": 0.0,
+  "division": "Départementale 3"
+ },
+ "SQY 15": {
+  "up": 0.0,
+  "down": 0.07615,
+  "division": "Départementale 3"
+ },
+ "SQY 16": {
+  "up": 0.0142,
+  "down": 0.0,
+  "division": "Départementale 3"
+ },
+ "SQY 14": {
+  "up": 0.55935,
+  "down": 0.0,
+  "division": "Départementale 3"
+ },
+ "SQY 13": {
+  "up": 0.95775,
+  "down": 0.0,
+  "division": "Départementale 3"
+ },
+ "SQY 12": {
+  "up": 0.0,
+  "down": 0.00175,
+  "division": "Départementale 3"
+ },
+ "SQY 17": {
+  "up": 0.1297,
+  "down": 0.0,
+  "division": "Départementale 3"
+ },
+ "SQY 23": {
+  "up": 0.0,
+  "down": 0.58295,
+  "division": "Départementale 4"
+ },
+ "SQY 22": {
+  "up": 0.0,
+  "down": 0.3826,
+  "division": "Départementale 4"
+ },
+ "SQY 24": {
+  "up": 0.0,
+  "down": 0.75335,
+  "division": "Départementale 4"
+ },
+ "SQY 20": {
+  "up": 0.0212,
+  "down": 0.0,
+  "division": "Départementale 4"
+ },
+ "SQY 21": {
+  "up": 0.0,
+  "down": 0.0004,
+  "division": "Départementale 4"
+ },
+ "SQY 19": {
+  "up": 0.01075,
+  "down": 0.0173,
+  "division": "Départementale 4"
+ }
+}
