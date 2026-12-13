@@ -4,9 +4,14 @@ import fftt_api
 CACHE="cache"; TODAY=datetime.date.today().isoformat()
 def g(p):
     f=os.path.join(CACHE,p.replace("/","_").replace("?","_")[:200]+".json")
-    if os.path.exists(f): return json.load(open(f))
+    if os.path.exists(f):
+        try: return json.load(open(f))
+        except ValueError: pass  # fichier en cours d'écriture par un autre thread
     d=fftt_api.get(p,retries=3,pause=5)
-    time.sleep(0.15); json.dump(d,open(f,"w")); return d
+    time.sleep(0.15)
+    tmp=f"{f}.{os.getpid()}.{id(d)}.tmp"
+    json.dump(d,open(tmp,"w")); os.replace(tmp,f)  # écriture atomique
+    return d
 def num(name):
     m=re.findall(r"(\d+)",name or ""); return int(m[-1]) if m else 99
 # numéro max utile par club et par genre : équipe présente dans une poule SQY, +1 pour les renforts
