@@ -122,6 +122,7 @@ Linky, chaudière, PC gaming RTX 5070, iPhone) et aux centres d'intérêt (sport
 | **HomePod mini** | Siri, AirPlay 2, s'accorde avec l'iPhone et l'Apple TV, hub Thread/Matter | Assistant vocal Apple uniquement | Environ 100 € |
 | **Sonos (Era 100…)** | Très bon son, excellente intégration Home Assistant en local, AirPlay 2 | Plus cher | Environ 250 € |
 | **Home Assistant Voice** | Assistant vocal 100 % local (avec Ollama sur la RTX 5070) | Petit haut-parleur : à coupler à une vraie enceinte pour la musique | Environ 60 $ |
+| **Devialet (Phantom I/II, Mania, Dione)** | Son haut de gamme, AirPlay 2, **intégration Home Assistant officielle** en local (Phantom I et II testées) | Pas d'assistant vocal intégré ; Mania partiellement reconnue (pas de lecture/pause) ; très cher | Plusieurs centaines à plusieurs milliers d'euros |
 | Echo (Amazon) ou Nest (Google) | Pas chers, bonnes annonces vocales | Cloud et collecte de données, à l'opposé du projet | Environ 50 à 100 € |
 
 **Avec Home Assistant :**
