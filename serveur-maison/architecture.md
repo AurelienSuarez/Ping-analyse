@@ -223,7 +223,7 @@ chaudière directement depuis Home Assistant. Le modèle exact de chaudière con
 |---|---|
 | Processeur | AMD Ryzen 5 7500F (6 cœurs, 12 threads, sans puce graphique intégrée) |
 | RAM | 32 Go |
-| Carte graphique | 12 Go de mémoire vidéo |
+| Carte graphique | NVIDIA GeForce RTX 5070, 12 Go GDDR7 |
 | Stockage | 1 To (932 Go affichés) |
 
 **Évaluation**
@@ -314,5 +314,5 @@ de bureau, ou pour éviter complètement Linux.
 
 ## Questions encore ouvertes
 1. ~~Gamme~~ : **Ryzen 7 32 Go validé** (voir [plan.md](plan.md)).
-2. Modèle exact de la carte graphique (ex. RTX 3060, RTX 4070) ?
+2. ~~Carte graphique~~ : **RTX 5070 12 Go**.
 3. Modèle exact de la chaudière (étiquette) ?
