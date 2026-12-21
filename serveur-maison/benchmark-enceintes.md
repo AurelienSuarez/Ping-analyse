@@ -89,6 +89,16 @@ Pour la musique et Home Assistant, il leur faut **aussi** du Wi-Fi (Spotify Conn
 | **Premium** | **KEF LSX II** (ou LSX II LT) : paire d'enceintes Wi-Fi avec entrée USB-C pour le PC | Un seul produit, très bon son, Spotify Connect, AirPlay 2, Chromecast | Environ 1 000 à 1 400 € |
 | Bonus | Petit caisson de basses | Plus d'impact en jeu et en film | Environ 150 à 400 € |
 
+#### Options détaillées pour le bureau (prix relevés, à vérifier)
+
+| Option | Branchement au PC | Streaming | Home Assistant | Prix relevé |
+|---|---|---|---|---|
+| **Edifier MR4 + WiiM Pro / Pro Plus** | Jack (sans latence) | Spotify Connect, AirPlay 2, Chromecast via le WiiM | ✅ Intégration officielle locale (WiiM/LinkPlay) | Environ 300 à 320 € le pack ([Kirstein](https://www.kirstein.de/fr/HiFi/Streamers-en-reseau/WiiM-Pro-Plus-Edifier-MR4-Ensemble-Stereo-Streaming.html)) |
+| **Triangle AIO Twin** (marque française) | Jack, optique ou Bluetooth | Wi-Fi, AirPlay, Spotify Connect (AirPlay 2 et Chromecast : sources contradictoires) | 🟡 Pas d'intégration dédiée connue | Environ 699 € la paire ([LDLC](https://www.ldlc.com/en/product/PB00433177.html), [Triangle](https://www.trianglehifi.fr/en/collections/enceintes-bluetooth/categorie_multiroom)) |
+| **KEF LSX II LT** | **USB-C** (tout-en-un) | Spotify Connect, AirPlay 2, Chromecast | 🟡 Via Google Cast | Environ 990 à 999 €, vue à 849 € en promo ([KEF](https://eu.kef.com/products/lsx-2-lt), [LDLC](https://ldlc.com/fiche/PB00727465.html), [Son-Vidéo](https://www.son-video.com/article/enceintes-enceintes-enceintes-sans-fil-hi-fi/kef/lsx-2-lt-blanc)) |
+| ❌ Paire de Sonos Era 100 | Entrée ligne avec adaptateur | Spotify Connect, AirPlay 2 | ✅ | Déconseillé : décalage du son en jeu |
+| ❌ Enceintes Bluetooth | Bluetooth | — | ❌ | Déconseillé : décalage du son en jeu |
+
 **Commande vocale à côté du clavier** : **Home Assistant Voice** (local, avec la RTX 5070).
 Exemples : « mode jeu » (Hue en couleurs, notifications coupées), « mets le PC en veille » (via HASS.Agent),
 « lance ma playlist focus sur le bureau ».
