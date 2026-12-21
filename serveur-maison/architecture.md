@@ -195,7 +195,29 @@ dédiée à l'IA plus tard si le besoin se confirme.
 - Le tout piloté par Home Assistant : chauffage baissé quand personne n'est là, relancé
   à l'approche du retour (localisation de l'iPhone).
 
+## Réponses complémentaires (3)
+
+| Sujet | Réponse |
+|---|---|
+| Première machine | Piste : réutiliser un ordinateur existant, ou une alternative au Mac mini |
+| Radiateurs | 4, bientôt 3 |
+| Chaudière | Saunier Duval / Vaillant (modèle exact à relever) |
+| Calendrier | Pas encore décidé |
+
+## Alternatives au Mac mini (ordres de grandeur, prix à vérifier)
+
+| Gamme | Exemples | Pour |
+|---|---|---|
+| Petit budget | Mini-PC Intel N150, 16 Go (Beelink, GMKtec, Geekom) : environ 200 à 600 $ | Services légers, Home Assistant, Vaultwarden. Pas d'IA |
+| **Milieu de gamme** | Mini-PC AMD Ryzen 7 8845HS, 32 Go (Beelink SER8, GMKtec K8 Plus, Minisforum UM880) : environ 500 à 1 300 $ | Proxmox + tous les services + petite IA |
+| Occasion pro | Lenovo ThinkCentre Tiny, Dell OptiPlex Micro, HP EliteDesk Mini reconditionnés | Très bon rapport qualité/prix, robustes et silencieux |
+| Réutilisation | Ordinateur existant | Gratuit pour démarrer, à évaluer (puissance, bruit, consommation) |
+
+Chez Saunier Duval et Vaillant, les thermostats connectés de la marque (MiGo, sensoHOME / myVAILLANT)
+communiquent avec la chaudière via le protocole **eBUS**. Un adaptateur eBUS permet aussi de piloter la
+chaudière directement depuis Home Assistant. Le modèle exact de chaudière confirmera la compatibilité.
+
 ## Questions encore ouvertes
-1. Marque et modèle de la chaudière (étiquette sur la chaudière) ?
-2. Combien de radiateurs, dans quelles pièces ?
-3. Choix final de la première machine : mini-PC Linux (Proxmox) ou Mac mini ?
+1. Caractéristiques de l'ordinateur existant (processeur, RAM, stockage, type de machine) ?
+2. Modèle exact de la chaudière (étiquette) ?
+3. Choix final de la première machine.
