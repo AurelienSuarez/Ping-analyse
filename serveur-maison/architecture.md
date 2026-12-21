@@ -292,6 +292,26 @@ en ajoutant des machines au Ryzen.
 
 L'adaptateur eBUS et les têtes thermostatiques peuvent venir dans un second temps.
 
+### Et un Mac mini, dans ce budget ?
+
+Dans 1 000 $, on atteint le Mac mini M6 de base (16 Go, 256 Go).
+
+| | Mac mini M6 16 Go / 256 Go | Mini-PC Ryzen 7 32 Go / 1 To |
+|---|---|---|
+| RAM | 16 Go (non extensible) | 32 Go (extensible) |
+| Stockage | 256 Go, SSD externe obligatoire | 1 To + emplacement pour un 2e SSD (miroir) |
+| Proxmox, VM isolées, instantanés | Non | Oui |
+| Docker | Docker Desktop (dans une VM) | Natif |
+| Home Assistant OS | VM UTM, dongle USB délicat | VM Proxmox, simple |
+| IA locale | Son point fort, mais déjà couvert par le PC gaming | Faible, déjà couverte par le PC gaming |
+| Silence, consommation | **Excellents** (quelques watts au repos) | Bons (15 à 25 W) |
+| Accessoires dans le budget | Difficile (SSD externe en plus) | Oui |
+
+**Conclusion** : le principal atout du Mac mini (l'IA locale) est déjà apporté par le PC gaming.
+Pour un serveur 24 h/24, le Ryzen 7 offre plus de RAM, plus de stockage, Proxmox et le miroir
+de SSD, pour le même prix. Le Mac mini se justifierait seulement s'il servait aussi d'ordinateur
+de bureau, ou pour éviter complètement Linux.
+
 ## Questions encore ouvertes
 1. Confirmation de la gamme : Ryzen 7 32 Go ?
 2. Modèle exact de la carte graphique (ex. RTX 3060, RTX 4070) ?
