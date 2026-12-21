@@ -314,7 +314,36 @@ Pour un serveur 24 h/24, le Ryzen 7 offre plus de RAM, plus de stockage, Proxmox
 de SSD, pour le même prix. Le Mac mini se justifierait seulement s'il servait aussi d'ordinateur
 de bureau, ou pour éviter complètement Linux.
 
+## Chaudière et compteur (relevés sur photo)
+
+| Équipement | Modèle |
+|---|---|
+| Chaudière | Saunier Duval **ThemaClassic V18/24-LC/1** (gaz, mixte chauffage + eau chaude) |
+| Compteur | Linky monophasé Sagemcom (60 A) |
+
+### Pilotage de la chaudière : trois options
+
+| Option | Comment | Local ? | Remarques |
+|---|---|---|---|
+| **A. Contact sec + têtes Zigbee** (recommandée) | Un relais Zigbee branché sur l'entrée thermostat de la chaudière la met en marche ou à l'arrêt ; les têtes thermostatiques Zigbee règlent chaque pièce | Oui | Simple, peu cher, fiable. Home Assistant décide quand chauffer |
+| B. Écosystème officiel Saunier Duval | Régulateur MiPro Sense ou MiSet + passerelle MiGo Link, puis intégration myPyllant dans Home Assistant | Non (cloud) | Plus cher ; compatibilité exacte de la ThemaClassic à confirmer avec un installateur |
+| C. eBUS direct | Adaptateur eBUS + logiciel ebusd | Oui | Pour bidouiller : les données disponibles sur ce modèle sont mal documentées |
+
+Sources : [forum HACF (ThemaClassic)](https://forum.hacf.fr/t/informations-chaudiere-saunier-duval-a-connecter/73208),
+[forum HACF (eBUS + ebusd)](https://forum.hacf.fr/t/gestion-chaudiere-saunier-duval/11065),
+[saunierduval.fr](https://www.saunierduval.fr/particulier/nos-produits/connectivite/),
+[myPyllant](https://github.com/signalkraft/mypyllant-component).
+
+⚠️ Le branchement sur la chaudière (option A) se fait chaudière hors tension ; en cas de doute,
+le faire faire lors de l'entretien annuel.
+
+### Compteur Linky
+- Le port **TIC** (téléinformation) est sous le cache du bas du compteur, accessible sans outil.
+- Un module **LiXee ZLinky** (Zigbee, alimenté par le compteur) s'y clipse et envoie la consommation
+  **en temps réel** à Home Assistant, en local.
+- Alternative sans matériel : l'API Enedis (consommation de la veille, via le cloud).
+
 ## Questions encore ouvertes
 1. ~~Gamme~~ : **Ryzen 7 32 Go validé** (voir [plan.md](plan.md)).
 2. ~~Carte graphique~~ : **RTX 5070 12 Go**.
-3. Modèle exact de la chaudière (étiquette) ?
+3. ~~Chaudière~~ : **ThemaClassic V18/24-LC/1**.
