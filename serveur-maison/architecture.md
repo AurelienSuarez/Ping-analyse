@@ -260,7 +260,39 @@ Il n'est **pas** le serveur 24 h/24, mais il sert de **machine IA à la demande*
 
 **Le serveur 24 h/24 sera donc un mini-PC à acheter**, à côté de la box.
 
+## Budget serveur : 1 000 $
+
+Financement de 1 000 $ disponible pour le serveur.
+
+### Un Ryzen 7 ou 3 à 4 mini-PC Intel N150 ?
+
+| | 1 × Ryzen 7 8845HS, 32 Go | 3 à 4 × Intel N150, 16 Go |
+|---|---|---|
+| Cœurs / threads | 8 / 16 sur une machine | 4 / 4 par machine |
+| Puissance d'un seul service | **Élevée** (un service ne tourne que sur une machine) | Faible |
+| RAM disponible pour un service | 32 Go | 16 Go max (la RAM ne s'additionne pas) |
+| Analyse photo Immich, transcodage | Rapide | Lent |
+| Résistance aux pannes | Non (une seule machine) | Oui, avec un cluster Proxmox (3 machines) |
+| Complexité | Simple | Cluster, stockage partagé, réseau : beaucoup plus complexe |
+| Consommation | Environ 15 à 25 W | Environ 30 à 50 W au total |
+
+**Conclusion** : un Ryzen 7 est plus performant pour un usage maison. Plusieurs petites machines
+ne se combinent pas en une grosse ; elles servent surtout à apprendre le clustering
+(Proxmox HA, Kubernetes, Docker Swarm) et à tolérer une panne. Un cluster reste possible plus tard
+en ajoutant des machines au Ryzen.
+
+### Répartition indicative (à confirmer avec les prix du moment)
+
+| Poste | Ordre de grandeur |
+|---|---|
+| Mini-PC Ryzen 7 8845HS, 32 Go, 1 To | 550 à 800 $ |
+| Deuxième SSD NVMe pour le miroir | 80 à 150 $ |
+| Petit onduleur | 60 à 100 $ |
+| Dongle Zigbee/Thread | 30 à 70 $ |
+
+L'adaptateur eBUS et les têtes thermostatiques peuvent venir dans un second temps.
+
 ## Questions encore ouvertes
-1. Gamme du mini-PC : Intel N150 16 Go (économique) ou Ryzen 7 32 Go (confortable pour Proxmox) ?
+1. Confirmation de la gamme : Ryzen 7 32 Go ?
 2. Modèle exact de la carte graphique (ex. RTX 3060, RTX 4070) ?
 3. Modèle exact de la chaudière (étiquette) ?
