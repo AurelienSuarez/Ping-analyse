@@ -73,3 +73,50 @@
 **Recommandation mise à jour** : pour la chambre ou la cuisine, **Sonos Era 100** plutôt qu'un HomePod mini
 (Spotify Connect natif + meilleure intégration Home Assistant). La Devialet reste au salon (Spotify Connect).
 
+## Plan audio par pièce
+
+Besoins exprimés : un « home cinéma » 2 enceintes autour de l'écran du bureau, une commande vocale à côté
+du clavier, une enceinte avec contrôle vocal dans la chambre, la Devialet au salon (peut-être une 2e cette
+année) avec un objet de contrôle vocal. Service de musique : Spotify.
+
+### Bureau (PC gaming)
+Pour le jeu, les enceintes doivent être **branchées au PC en filaire** (pas de décalage du son).
+Pour la musique et Home Assistant, il leur faut **aussi** du Wi-Fi (Spotify Connect, AirPlay, Google Cast).
+
+| Option | Matériel | Avantages | Prix indicatif |
+|---|---|---|---|
+| **Économique** | 2 enceintes actives de bureau (ex. Edifier MR4 ou R1280DBs) branchées au PC + **streamer WiiM** sur leur 2e entrée | Gaming sans latence, Spotify Connect, AirPlay et Home Assistant via le WiiM | Environ 200 à 300 € |
+| **Premium** | **KEF LSX II** (ou LSX II LT) : paire d'enceintes Wi-Fi avec entrée USB-C pour le PC | Un seul produit, très bon son, Spotify Connect, AirPlay 2, Chromecast | Environ 1 000 à 1 400 € |
+| Bonus | Petit caisson de basses | Plus d'impact en jeu et en film | Environ 150 à 400 € |
+
+**Commande vocale à côté du clavier** : **Home Assistant Voice** (local, avec la RTX 5070).
+Exemples : « mode jeu » (Hue en couleurs, notifications coupées), « mets le PC en veille » (via HASS.Agent),
+« lance ma playlist focus sur le bureau ».
+
+### Chambre
+| Matériel | Rôle | Prix indicatif |
+|---|---|---|
+| **Sonos Era 100** | Musique (Spotify Connect), contrôle vocal de la musique (Sonos Voice Control), annonces | Environ 250 € |
+| **Home Assistant Voice** (table de nuit) | Domotique à la voix : « bonne nuit », réveil, chauffage | Environ 60 $ |
+Réveil : lumière Hue progressive + playlist Spotify sur l'Era 100.
+
+### Salon
+| Matériel | Rôle | Prix indicatif |
+|---|---|---|
+| **Devialet** (après réparation) | Musique (Spotify Connect), son de l'Apple TV | Déjà possédée |
+| 2e Devialet (plus tard) | Paire stéréo avec la première | Selon modèle |
+| **Home Assistant Voice** | Commande vocale locale : « mode cinéma », « pause », lumières | Environ 60 $ |
+Sans rien acheter : la **télécommande Siri de l'Apple TV** pilote aussi les lumières et scènes via HomeKit Bridge.
+
+### Multiroom
+**Music Assistant** regroupe Devialet, Sonos et enceintes du bureau : la même playlist Spotify dans toutes
+les pièces, ou la musique qui suit d'une pièce à l'autre.
+
+### Budget audio total (hors Devialet)
+| Scénario | Bureau | Chambre | Voix (3 × HA Voice) | Total indicatif |
+|---|---|---|---|---|
+| Économique | Environ 250 € | Environ 250 € | Environ 180 $ | **Environ 700 €** |
+| Premium | Environ 1 200 € | Environ 250 € | Environ 180 $ | **Environ 1 650 €** |
+
+Ce budget est séparé de celui du serveur.
+
