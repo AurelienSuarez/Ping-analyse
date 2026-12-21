@@ -363,7 +363,14 @@ le faire faire lors de l'entretien annuel.
 - **Voiture** : rappel si elle n'est pas verrouillée le soir, ou si l'autonomie est basse avant un long trajet du lendemain.
 - **Tableau de bord** sur l'Apple TV ou une tablette : météo, transports, activité sportive de la semaine.
 
+## Enceinte Devialet
+
+Une enceinte Devialet est déjà présente, **à faire réparer**. Une fois revenue :
+- mettre à jour le firmware via l'appli Devialet (2.16.1 minimum pour l'intégration Home Assistant) ;
+- l'intégrer dans Home Assistant (phase 2) : musique, annonces vocales, mode cinéma avec l'Apple TV et les Hue.
+
 ## Questions encore ouvertes
+- Modèle de l'enceinte Devialet (Phantom I, Phantom II, Mania, Dione) ?
 - Marque et modèle de la voiture ?
 - Trajets habituels (lignes de transport, gare, trajet domicile-travail) ?
 1. ~~Gamme~~ : **Ryzen 7 32 Go validé** (voir [plan.md](plan.md)).
