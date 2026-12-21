@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feuille de route du serveur maison</title>
+<meta name="claude:search" content="Feuille de route d'un projet de serveur maison, de la préparation à la mise en service : cadrage, préparation gratuite, achat, puis sept phases d'installation (Proxmox, Home Assistant, Docker, photos, IA locale, chauffage, audio). Chaque étape indique ce qu'on fait, ce qu'il faut, le temps et le coût estimés. Ressemble à une frise chronologique ou un plan de projet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1a17);--ink:light-dark(#10201c,#e9f2ee);--soft:light-dark(#4a5d57,#a9bdb6);--line:light-dark(#d5e0dc,#23403a);--g:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--card:light-dark(#f3f8f5,#112622)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;margin:0}
+header{background:var(--g);color:var(--lime)}
+h1{font-size:clamp(32px,4.6vw,52px);color:#fff;max-width:22ch}
+header p{margin:14px 0 0;max-width:64ch}
+.track{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;margin-top:28px}
+.track div{height:14px;border-radius:3px;background:rgba(230,245,200,.18)}
+.track div.done{background:var(--lime)}
+.track div.now{background:var(--coral)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:10px;font-size:14px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px;background:var(--c)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:16px;margin-top:26px}
+.kpis b{display:block;font:700 clamp(26px,3.4vw,36px) "Inter Tight",sans-serif;color:#fff}
+.kpis span{font-size:14px;opacity:.9}
+h2{font-size:clamp(26px,3.2vw,38px);margin-bottom:8px}
+.lead{color:var(--soft);margin:0 0 22px;max-width:70ch}
+ol{list-style:none;margin:0;padding:0}
+ol>li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;position:relative;padding-bottom:26px}
+ol>li::after{content:"";position:absolute;left:27px;top:56px;bottom:0;width:2px;background:var(--line)}
+ol>li:last-child::after{display:none}
+.dot{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:700 18px "Inter Tight",sans-serif;background:var(--card);color:var(--g);border:2px solid var(--line);z-index:1}
+.done .dot{background:var(--g);color:var(--lime);border-color:var(--g)}
+.now .dot{background:var(--coral);color:#1c0a06;border-color:var(--coral)}
+:root[data-theme=dark] .dot{color:var(--lime)}
+.step{background:var(--card);border-radius:14px;padding:18px 20px}
+.now .step{outline:2px solid var(--coral)}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.top h3{font-size:22px}
+.tag{font:600 13px Inter,sans-serif;padding:3px 10px;border-radius:12px;background:var(--line)}
+.done .tag{background:var(--g);color:var(--lime)}
+.now .tag{background:var(--coral);color:#1c0a06}
+.step p{margin:8px 0 0;color:var(--soft)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px 26px;margin-top:12px}
+.cols h4{margin:0 0 4px;font:600 14px Inter,sans-serif}
+.cols ul{margin:0;padding-left:18px}
+.cols li{margin:2px 0}
+.meta{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:12px;font-size:14px;font-weight:600}
+.meta span{color:var(--g)}
+:root[data-theme=dark] .meta span{color:var(--lime)}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px 36px}
+.who h3{font-size:22px;margin-bottom:6px}
+.who ul{margin:0;padding-left:18px;color:var(--soft)}
+footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:520px){ol>li{grid-template-columns:40px minmax(0,1fr);gap:12px}.dot{width:40px;height:40px;font-size:15px}ol>li::after{left:19px;top:40px}}
+</style>
+</head>
+<body>
+<header class="band">
+<div class="wrap">
+<h1>Ton serveur maison, de l'idée à la mise en service</h1>
+<p>Le cadrage est terminé. On est à l'étape « avant l'achat » : tout ce qui est gratuit peut commencer dès maintenant, pendant que le dépôt se prépare.</p>
+<div class="track" id="track" aria-label="Avancement : 1 étape sur 10 terminée, 1 en cours"></div>
+<div class="legend"><span style="--c:var(--lime)">terminé</span><span style="--c:var(--coral)">en cours</span><span style="--c:rgba(230,245,200,.3)">à venir</span></div>
+<div class="kpis">
+<div><b>10 étapes</b><span>du cadrage au bonus</span></div>
+<div><b>≈ 6 à 10 week-ends</b><span>à son rythme, phases 1 à 7</span></div>
+<div><b>≈ 1 000 $</b><span>serveur (financement)</span></div>
+<div><b>≈ 300 à 450 €</b><span>protection des données et domotique</span></div>
+</div>
+</div>
+</header>
+
+<section class="band">
+<div class="wrap">
+<h2>Les étapes</h2>
+<p class="lead">Chaque phase apporte quelque chose d'utilisable tout de suite. Rien n'oblige à tout faire d'un coup : on peut s'arrêter après n'importe quelle phase. Durées et prix sont des estimations.</p>
+<ol id="steps"></ol>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap">
+<h2>Qui fait quoi</h2>
+<div class="who">
+<div><h3>Toi</h3><ul><li>Les achats et les branchements</li><li>Lancer les commandes indiquées, pas à pas</li><li>Tester avec l'iPhone et dire ce qui coince</li><li>Choisir les options (enceintes, services)</li></ul></div>
+<div><h3>Claude, dans ce dépôt</h3><ul><li>Les fichiers Docker Compose et la configuration</li><li>Les guides d'installation pour débutant Linux</li><li>Les automatisations Home Assistant</li><li>Le dépannage à partir de tes messages d'erreur</li></ul></div>
+<div><h3>Avec quelqu'un d'autre</h3><ul><li>Le relais sur la chaudière : hors tension, ou par le chauffagiste</li><li>La réparation de la Devialet : SAV Devialet</li></ul></div>
+</div>
+</div>
+</section>
+
+<footer class="band"><div class="wrap">Feuille de route tirée des fichiers du dossier serveur-maison (architecture, plan, liste de courses, idées). Prix et durées indicatifs, à revérifier au moment d'agir.</div></footer>
+
+<script>
+{
+const S=[
+{s:"done",t:"Cadrage",tag:"Terminé",d:"Questionnaire, besoins, choix de l'architecture et du matériel.",a:["Mini-PC Ryzen 7 32 Go sous Proxmox, à côté de la box","PC gaming RTX 5070 pour l'IA à la demande","Tailscale pour l'accès depuis l'iPhone","Liste de courses, plan audio, idées"],b:[],time:"Fait",cost:"0 €"},
+{s:"now",t:"Avant l'achat",tag:"En cours",d:"Tout ce qui est gratuit et sans risque, pour apprendre et gagner du temps le jour J.",a:["Installer Ollama sur le PC gaming et tester un modèle","Créer un compte Tailscale (PC + iPhone)","Activer le Wake-on-LAN (BIOS + Windows), tester à travers le CPL","Vérifier les conditions du financement Docker","Claude prépare la phase 0 dans le dépôt : structure, Docker Compose, guides"],b:["Rien à acheter"],time:"1 à 2 soirées",cost:"0 €"},
+{s:"",t:"Achat du lot 1",tag:"À venir",d:"Le serveur lui-même. Le reste peut attendre.",a:["Comparer les prix du moment (UM880 Plus, K8 Plus, SER8)","Vérifier les 2 emplacements SSD M.2","Commander le mini-PC et un câble Ethernet"],b:["Mini-PC Ryzen 7 32 Go 1 To","Câble Ethernet Cat 6","Clé USB pour l'installation"],time:"Délai de livraison",cost:"≈ 900 à 1 100 $"},
+{s:"",t:"Phase 1 · Le socle",tag:"À venir",d:"Le mini-PC devient un serveur joignable depuis l'iPhone.",a:["Installer Proxmox depuis la clé USB","Adresse IP fixe sur la box","Tailscale sur le serveur","Première sauvegarde et premier instantané"],b:["Mini-PC branché à la box","Un écran et un clavier pour l'installation"],time:"1 week-end",cost:"0 €"},
+{s:"",t:"Phase 2 · Domotique",tag:"À venir",d:"Tout l'appartement pilotable depuis l'iPhone et Siri.",a:["VM Home Assistant OS","Hue, Apple TV, robot Xiaomi, lave-linge Samsung","HomeKit Bridge pour l'appli Maison et Siri","Premières automatisations : mode cinéma, lessive terminée, ménage en ton absence"],b:["Appli Home Assistant sur l'iPhone"],time:"1 à 2 week-ends",cost:"0 €"},
+{s:"",t:"Phase 3 · Services essentiels",tag:"À venir",d:"Mots de passe et bloqueur de pubs pour tout l'appart.",a:["VM Debian + Docker","Vaultwarden (appli Bitwarden sur l'iPhone)","AdGuard Home réglé sur la box","Caddy, Uptime Kuma et notifications ntfy"],b:["Fichiers Docker Compose du dépôt"],time:"1 week-end",cost:"0 €"},
+{s:"",t:"Phase 4 · Photos, fichiers, sauvegardes",tag:"À venir",d:"Les photos de l'iPhone sauvegardées chez toi, en sécurité.",a:["Immich et sauvegarde automatique de l'iPhone","Nextcloud ou Seafile pour les fichiers","Miroir des 2 SSD","Sauvegarde chiffrée hors de la maison chaque nuit"],b:["2e SSD NVMe","Disque USB","Stockage hors site"],time:"1 week-end",cost:"≈ 150 à 300 € + quelques €/mois"},
+{s:"",t:"Phase 5 · IA locale",tag:"À venir",d:"Ton PC gaming devient l'IA privée du serveur.",a:["Ollama ouvert au réseau local","Réveil du PC à la demande","Open WebUI accessible depuis l'iPhone","Assistant vocal Home Assistant en local"],b:["Home Assistant Voice (option)"],time:"1 week-end",cost:"0 à 60 $"},
+{s:"",t:"Phase 6 · Chauffage et énergie",tag:"À venir",d:"Un appart chaud quand tu rentres, et la conso en temps réel.",a:["Dongle Zigbee et Zigbee2MQTT","Module ZLinky sur le Linky","Relais sur l'entrée thermostat de la chaudière","3 têtes thermostatiques et plannings"],b:["Dongle Zigbee","ZLinky","Relais contact sec","3 têtes thermostatiques"],time:"1 à 2 week-ends",cost:"≈ 200 à 250 €"},
+{s:"",t:"Phase 7 · Audio et bonus",tag:"À venir",d:"Selon les envies, sans ordre imposé.",a:["Devialet (après réparation), enceintes du bureau et de la chambre","Music Assistant avec Spotify, annonces vocales","Météo, transports, Strava, voiture","Site SQY Ping hébergé, finances, actualités"],b:["Selon les choix d'enceintes"],time:"Au fil de l'eau",cost:"Variable"}
+];
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const li=a=>a.map(x=>`<li>${esc(x)}</li>`).join("");
+document.getElementById("track").innerHTML=S.map(x=>`<div class="${x.s}"></div>`).join("");
+document.getElementById("steps").innerHTML=S.map((x,i)=>`<li class="${x.s}"><div class="dot">${["✓","0","A","1","2","3","4","5","6","7"][i]}</div><div class="step"><div class="top"><h3>${esc(x.t)}</h3><span class="tag">${esc(x.tag)}</span></div><p>${esc(x.d)}</p><div class="cols"><div><h4>Ce qu'on fait</h4><ul>${li(x.a)}</ul></div>${x.b.length?`<div><h4>Ce qu'il faut</h4><ul>${li(x.b)}</ul></div>`:""}</div><div class="meta">Temps : <span>${esc(x.time)}</span> Coût : <span>${esc(x.cost)}</span></div></div></li>`).join("");
+}
+</script>
+</body>
+</html>
