@@ -36,7 +36,7 @@ trouvées en France datent de 2025
 | 2 | Disque USB externe pour les sauvegardes | Peut être un disque déjà possédé |
 | 3 | Petit onduleur | Plus tard |
 | 3 | Dongle Zigbee/Thread (ex. SMLIGHT SLZB-06, HA Connect ZBT-2) | Au moment d'ajouter des objets Zigbee |
-| 4 | Adaptateur eBUS + têtes thermostatiques Zigbee (3) | Phase chauffage |
+| 4 | Relais contact sec Zigbee + têtes thermostatiques Zigbee (3) | Phase chauffage |
 
 ### Liste de courses détaillée
 
