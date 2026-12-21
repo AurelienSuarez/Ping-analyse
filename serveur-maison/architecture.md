@@ -365,12 +365,13 @@ le faire faire lors de l'entretien annuel.
 
 ## Enceinte Devialet
 
-Une enceinte Devialet est déjà présente, **à faire réparer**. Une fois revenue :
+Une enceinte **Devialet Phantom I** est déjà présente, **à faire réparer**. Modèle testé avec l'intégration
+Home Assistant officielle ; entrée optique pour la TV. Une fois revenue :
 - mettre à jour le firmware via l'appli Devialet (2.16.1 minimum pour l'intégration Home Assistant) ;
 - l'intégrer dans Home Assistant (phase 2) : musique, annonces vocales, mode cinéma avec l'Apple TV et les Hue.
 
 ## Questions encore ouvertes
-- Modèle de l'enceinte Devialet (Phantom I, Phantom II, Mania, Dione) ?
+- ~~Modèle Devialet~~ : **Phantom I** (version 103 dB ou 108 dB à vérifier dans l'appli Devialet).
 - Marque et modèle de la voiture ?
 - Trajets habituels (lignes de transport, gare, trajet domicile-travail) ?
 1. ~~Gamme~~ : **Ryzen 7 32 Go validé** (voir [plan.md](plan.md)).

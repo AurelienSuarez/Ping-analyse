@@ -141,7 +141,8 @@ Sans rien acheter : la **télécommande Siri de l'Apple TV** pilote aussi les lu
 **Une ou deux Devialet ?**
 - Une seule : très bien pour la musique et les films.
 - Deux en **paire stéréo** (gauche/droite de la TV) : vraie scène sonore pour les films et les jeux.
-  À vérifier : les deux doivent être de la même génération pour s'appairer.
+  Modèle actuel : **Phantom I**. Pour la paire stéréo, viser une 2e Phantom I de la même version
+  (103 dB ou 108 dB), y compris en occasion.
 
 **Contrôle vocal**
 | Option | Ce que ça permet | Prix indicatif |
