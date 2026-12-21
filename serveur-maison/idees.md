@@ -117,6 +117,8 @@ Linky, chaudière, PC gaming RTX 5070, iPhone) et aux centres d'intérêt (sport
 
 ## 🔊 Enceintes connectées
 
+Comparatif détaillé : [benchmark-enceintes.md](benchmark-enceintes.md).
+
 | Choix | Points forts | Limites | Ordre de prix |
 |---|---|---|---|
 | **HomePod mini** | Siri, AirPlay 2, s'accorde avec l'iPhone et l'Apple TV, hub Thread/Matter | Assistant vocal Apple uniquement | Environ 100 € |
