@@ -1,7 +1,12 @@
 # Benchmark des enceintes compatibles Home Assistant
 
 > Prix indicatifs (ordres de grandeur, à vérifier) et qualité d'intégration telle que documentée
-> par Home Assistant et sa communauté. « Local » = fonctionne sans passer par le cloud du fabricant.
+> par Home Assistant et sa communauté.
+> Sources Bose et Marshall : [bose.com](https://www.bose.com/soundtouch-end-of-life),
+> [What Hi-Fi](https://www.whathifi.com/speakers/wireless-speakers/bose-extends-the-life-of-its-soundtouch-speakers-following-backlash-heres-which-features-will-still-work),
+> [SoundTouchPlus](https://github.com/thlucas1/homeassistantcomponent_soundtouchplus/discussions/37),
+> [manuel Marshall Uxbridge](https://www.marshall.com/on/demandware.static/-/Library-Sites-SharedLibrary-Marshall/default/images/cms-pages/user/Uxbridge_Online_User_manual_Google_Assistant_2020-02-25_en.pdf),
+> [test Acton III](https://armorsound.com/best-marshall-acton-iii-stereo-home-speaker-review/). « Local » = fonctionne sans passer par le cloud du fabricant.
 
 ## Critères
 
@@ -25,6 +30,10 @@
 | **Yamaha MusicCast** | ✅ Officielle, locale | ✅ | ✅ Via DLNA/AirPlay | ✅ (récents) | ❌ | Environ 200 à 500 € | ⭐⭐⭐ |
 | **Bluesound (BluOS)** | ✅ Officielle, locale | ✅ | ✅ | ✅ | ❌ | Environ 300 à 800 € | ⭐⭐⭐⭐ |
 | **WiiM** (streamers et enceintes, plateforme LinkPlay) | ✅ Officielle, locale | ✅ | ✅ | ✅ | Selon modèle | Environ 90 à 250 € | ⭐⭐⭐⭐ (rapport qualité/prix) |
+| **Bose SoundTouch** (anciens modèles) | ❌ Cloud arrêté en mai 2026 ; contrôle local partiel via projets communautaires (API ouverte par Bose) | 🟡 Via Music Assistant (DLNA/UPnP), à tester | 🟡 DLNA | Selon modèle | ❌ | Occasion | ⭐ |
+| **Bose Smart** (gamme actuelle : barres de son, Home Speaker) | 🟡 Pas d'intégration officielle ; Google Cast ou AirPlay selon le modèle | 🟡 Via Google Cast | 🟡 Via Cast / AirPlay | Selon modèle | Alexa (cloud) | Environ 300 à 900 € | ⭐⭐ |
+| **Marshall Wi-Fi** (Uxbridge, anciennes gammes « Multi-room » et « Voice ») | 🟡 Via Google Cast (Chromecast intégré), pas d'intégration dédiée | ✅ Via Google Cast | ✅ Via Cast | ✅ | Google ou Alexa selon modèle | Environ 150 à 400 € (souvent en occasion) | ⭐⭐⭐ |
+| **Marshall gamme III** (Acton III, Stanmore III, Woburn III) | ❌ Bluetooth uniquement, pas de Wi-Fi | ❌ | ❌ | ❌ | ❌ | Environ 250 à 500 € | ⭐ |
 | **Home Assistant Voice** | ✅ Native | ✅ | ✅ | ❌ | ✅ **100 % local** (avec Ollama) | Environ 60 $ | ⭐⭐⭐⭐ pour la voix, ⭐ pour la musique |
 
 ## Points clés
@@ -36,6 +45,10 @@
 - **Meilleur rapport qualité/prix** : WiiM. Un streamer WiiM peut aussi rendre « connectée » une
   enceinte ou une chaîne hi-fi existante.
 - **Assistant vocal privé** : Home Assistant Voice, à combiner avec une vraie enceinte pour la musique.
+- **Bose** : la gamme SoundTouch a perdu son cloud en mai 2026 ; la gamme Smart passe par Google Cast
+  ou AirPlay, sans intégration dédiée. Possible, mais pas un bon choix pour Home Assistant.
+- **Marshall** : seuls les modèles Wi-Fi avec Chromecast s'intègrent (via Google Cast). Les gammes III,
+  en Bluetooth seul, ne sont pas pilotables par Home Assistant.
 - **À éviter pour ce projet** : Amazon Echo (cloud, intégration fragile), sauf pour des annonces simples
   à petit prix.
 
