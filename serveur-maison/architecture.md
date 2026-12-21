@@ -158,7 +158,44 @@ Sources : [labonneconfig.fr](https://labonneconfig.fr/ordinateurs/apple/mac-mini
 **au moins 24 à 32 Go de mémoire**. 16 Go suffisent pour les services, mais pas pour faire tourner
 Home Assistant, Docker et de l'IA en même temps.
 
+## Réponses complémentaires (2)
+
+| Sujet | Réponse |
+|---|---|
+| Machine | Autour de 1 000 € ; possibilité d'en ajouter une autre plus tard |
+| Budget max tout compris | 2 000 € |
+| Deuxième personne | Accès à la domotique seulement |
+| Chauffage | Radiateurs à eau avec chaudière individuelle |
+
+## Combiner deux machines plus tard ?
+
+Oui, mais pas en « fusionnant » leur puissance en un seul gros ordinateur. Deux machines
+peuvent en revanche **se répartir le travail** :
+
+- **Cluster Proxmox** : les machines se gèrent depuis une seule interface, et on déplace une
+  VM de l'une à l'autre en quelques clics. Avec 3 machines (ou 2 + un petit arbitre),
+  une VM redémarre automatiquement sur l'autre machine si la première tombe en panne.
+- **Répartition des services** : par exemple, la première machine garde la domotique et les
+  services, la deuxième s'occupe de l'IA. Ollama s'appelle par le réseau, donc Home Assistant
+  ou Immich peuvent l'utiliser où qu'il tourne.
+- **IA répartie** : des outils comme exo ou llama.cpp (mode RPC) peuvent découper un gros modèle
+  sur plusieurs machines, surtout efficace entre Mac reliés en Thunderbolt. Sur Ethernet
+  classique, c'est nettement plus lent.
+
+**Stratégie retenue** : une première machine pour les services aujourd'hui, une machine
+dédiée à l'IA plus tard si le besoin se confirme.
+
+## Chauffage : radiateurs à eau + chaudière
+
+- **Thermostat connecté** qui pilote la chaudière (ex. Netatmo, Tado, ou thermostat Zigbee),
+  à choisir selon la marque et le modèle de la chaudière (vérifier la compatibilité
+  **OpenTherm** : réglage plus fin et économies).
+- **Têtes thermostatiques Zigbee** sur les radiateurs (ex. Sonoff TRVZB, Aqara) pour régler
+  chaque pièce.
+- Le tout piloté par Home Assistant : chauffage baissé quand personne n'est là, relancé
+  à l'approche du retour (localisation de l'iPhone).
+
 ## Questions encore ouvertes
-1. Type de chauffage (électrique, gaz individuel, collectif) ?
-2. La deuxième personne doit-elle avoir ses propres comptes (photos, mots de passe) ?
-3. Choix final du matériel : Mac mini ou mini-PC Linux ?
+1. Marque et modèle de la chaudière (étiquette sur la chaudière) ?
+2. Combien de radiateurs, dans quelles pièces ?
+3. Choix final de la première machine : mini-PC Linux (Proxmox) ou Mac mini ?
