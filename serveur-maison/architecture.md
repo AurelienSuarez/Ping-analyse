@@ -255,6 +255,8 @@ Il n'est **pas** le serveur 24 h/24, mais il sert de **machine IA à la demande*
   à distance. (Fonctionne en Ethernet ; à tester si le lien TP-Link est un adaptateur CPL.)
 - Ajouté à **Tailscale** pour être joignable aussi depuis l'extérieur.
 - Pendant une partie, l'IA est déchargée de la carte graphique (pas de conflit avec le jeu).
+- Windows n'est pas activé : aucun impact sur Ollama, Tailscale ou le Wake-on-LAN. Vérifier dans
+  Paramètres > Système > Activation s'il n'existe pas déjà une licence numérique liée à la carte mère.
 
 **Le serveur 24 h/24 sera donc un mini-PC à acheter**, à côté de la box.
 
