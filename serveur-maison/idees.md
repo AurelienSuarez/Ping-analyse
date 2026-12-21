@@ -91,6 +91,49 @@ Linky, chaudière, PC gaming RTX 5070, iPhone) et aux centres d'intérêt (sport
 - **Actual Budget** : budget perso, abonnements, économies réalisées grâce au serveur.
 - **Rappels d'entretien** : entretien annuel de la chaudière, filtre du robot, contrôle technique.
 
+## 💶 Finances
+
+- **Ghostfolio** : suivi de portefeuille (actions, ETF, crypto), performance, dividendes, répartition.
+  Alternative auto-hébergée aux applis de suivi boursier.
+- **Actual Budget** ou **Firefly III** : budget, catégories de dépenses, import des relevés bancaires
+  (fichiers CSV ou OFX).
+- **Wallos** : tous les abonnements au même endroit, avec rappel avant chaque renouvellement.
+- **Dans Home Assistant** : cours des marchés en capteurs, alerte si un ETF ou une crypto bouge de plus de X %.
+- **Prix des carburants** : intégration communautaire qui affiche la station la moins chère autour de soi.
+- **Électricité** : si le contrat est en option Tempo, alerte la veille d'un jour rouge et décalage
+  automatique des appareils gourmands.
+- **Changedetection.io** : alerte quand un prix baisse (par exemple le mini-PC de la liste de courses).
+- **Résumé financier du dimanche** rédigé par l'IA locale (les données ne quittent pas la maison).
+
+## 📰 Actualités
+
+- **FreshRSS** ou **Miniflux** : un lecteur RSS pour toutes ses sources (presse, blogs tech, sport,
+  Docker, ping), lisible sur l'iPhone avec une appli compatible.
+- **Revue de presse IA** : chaque matin, Ollama résume les articles de la nuit en quelques lignes, par thème.
+- **Briefing audio du matin** sur les enceintes : météo, transports, actualités résumées, marchés.
+- **Alertes ciblées** : notification seulement pour certains mots-clés (une équipe, une entreprise,
+  une sortie de jeu, une nouvelle version de Docker).
+- **Wallabag** ou **Karakeep** : mettre un article de côté pour le lire plus tard, même hors ligne.
+
+## 🔊 Enceintes connectées
+
+| Choix | Points forts | Limites | Ordre de prix |
+|---|---|---|---|
+| **HomePod mini** | Siri, AirPlay 2, s'accorde avec l'iPhone et l'Apple TV, hub Thread/Matter | Assistant vocal Apple uniquement | Environ 100 € |
+| **Sonos (Era 100…)** | Très bon son, excellente intégration Home Assistant en local, AirPlay 2 | Plus cher | Environ 250 € |
+| **Home Assistant Voice** | Assistant vocal 100 % local (avec Ollama sur la RTX 5070) | Petit haut-parleur : à coupler à une vraie enceinte pour la musique | Environ 60 $ |
+| Echo (Amazon) ou Nest (Google) | Pas chers, bonnes annonces vocales | Cloud et collecte de données, à l'opposé du projet | Environ 50 à 100 € |
+
+**Avec Home Assistant :**
+- **Music Assistant** (module de Home Assistant) : une seule interface pour la musique (Spotify,
+  radios, fichiers locaux…) vers toutes les enceintes, en multiroom.
+- **Annonces vocales** : « La lessive est finie », « Ton train part dans 10 minutes », « Il va pleuvoir ».
+- **Musique qui suit** : la musique passe d'une pièce à l'autre, s'arrête quand on sort.
+- **Réveil en douceur** : lumière Hue progressive + radio ou playlist à faible volume.
+
+**Combinaison conseillée** : HomePod mini (musique, Siri, Matter) dans le salon, et plus tard un
+Home Assistant Voice pour l'assistant vocal local.
+
 ## 🛒 Matériel en plus, par ordre d'intérêt
 
 | Article | Usage | Ordre de prix |
@@ -101,5 +144,6 @@ Linky, chaudière, PC gaming RTX 5070, iPhone) et aux centres d'intérêt (sport
 | Capteur de CO₂ | Qualité de l'air | Environ 40 à 80 € |
 | Capteur de présence mmWave | Lumières automatiques | Environ 30 à 80 € |
 | Détecteur de fumée connecté | Sécurité | Environ 30 à 50 € |
+| HomePod mini | Musique, Siri, annonces, hub Matter | Environ 100 € |
 
 Prix indicatifs, à vérifier au moment de l'achat.
