@@ -313,6 +313,6 @@ de SSD, pour le même prix. Le Mac mini se justifierait seulement s'il servait a
 de bureau, ou pour éviter complètement Linux.
 
 ## Questions encore ouvertes
-1. Confirmation de la gamme : Ryzen 7 32 Go ?
+1. ~~Gamme~~ : **Ryzen 7 32 Go validé** (voir [plan.md](plan.md)).
 2. Modèle exact de la carte graphique (ex. RTX 3060, RTX 4070) ?
 3. Modèle exact de la chaudière (étiquette) ?
