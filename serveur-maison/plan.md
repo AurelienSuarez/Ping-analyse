@@ -38,6 +38,47 @@ trouvées en France datent de 2025
 | 3 | Dongle Zigbee/Thread (ex. SMLIGHT SLZB-06, HA Connect ZBT-2) | Au moment d'ajouter des objets Zigbee |
 | 4 | Adaptateur eBUS + têtes thermostatiques Zigbee (3) | Phase chauffage |
 
+### Liste de courses détaillée
+
+> Prix indicatifs (ordres de grandeur, décembre 2026) : à vérifier au moment de l'achat,
+> la RAM et les SSD ont beaucoup augmenté.
+
+#### Lot 1 : le serveur (financement de 1 000 $)
+- [ ] **Mini-PC Ryzen 7 8845HS, 32 Go, SSD 1 To, 2 emplacements M.2** : Minisforum UM880 Plus, GMKtec K8 Plus ou Beelink SER8. Environ 800 à 950 $
+- [ ] **Deuxième SSD NVMe 1 To** (PCIe 4.0, M.2 2280, même capacité que le premier) pour le miroir. Environ 80 à 150 $
+- [ ] **Câble Ethernet Cat 6, 1 à 2 m** (mini-PC → box). Environ 5 à 10 €
+- [ ] **Clé USB de 8 Go ou plus** pour installer Proxmox (à récupérer si tu en as une)
+
+#### Lot 2 : protection des données
+- [ ] **Onduleur 600 à 800 VA avec port USB** (ex. APC Back-UPS, Eaton 3S) : arrêt propre du serveur pendant une coupure. Environ 80 à 120 €
+- [ ] **Disque dur ou SSD USB externe 1 à 2 To** pour les sauvegardes locales (à récupérer si tu en as un). Environ 60 à 90 €
+- [ ] **Stockage hors site** : abonnement de quelques euros par mois (ex. Backblaze B2, Hetzner Storage Box), ou un disque chez un proche
+
+#### Lot 3 : domotique
+- [ ] **Dongle Zigbee/Thread USB** : Home Assistant Connect ZBT-2 (ou SMLIGHT SLZB-06 en Ethernet). Environ 40 à 50 €
+- [ ] **Module Linky LiXee ZLinky** (consommation en temps réel). Environ 50 €
+- [ ] **3 têtes thermostatiques Zigbee** (ex. Sonoff TRVZB), vérifier le type de vanne des radiateurs. Environ 30 à 40 € pièce
+- [ ] **Relais contact sec compatible Zigbee** pour l'entrée thermostat de la chaudière (ex. Shelly 1 Gen4 en mode Zigbee), à poser chaudière hors tension ou par le chauffagiste. Environ 20 à 25 €
+
+#### Lot 4 : bonus (plus tard)
+- [ ] Capteurs d'ouverture de fenêtre Zigbee (alerte pluie, coupure du chauffage fenêtre ouverte). Environ 15 € pièce
+- [ ] Capteurs de température et d'humidité Zigbee (un par pièce). Environ 10 à 15 € pièce
+- [ ] Bouton Zigbee près de la porte (« je pars » : tout s'éteint). Environ 15 €
+
+#### Gratuit
+Proxmox, Home Assistant, Docker, Tailscale, Vaultwarden, Immich, AdGuard Home, Ollama, Nextcloud.
+
+#### Récapitulatif
+| Lot | Total indicatif |
+|---|---|
+| 1. Serveur | Environ 900 à 1 100 $ |
+| 2. Protection des données | Environ 80 à 210 € + quelques €/mois |
+| 3. Domotique | Environ 200 à 250 € |
+| 4. Bonus | Selon les envies |
+
+Le lot 1 tient à peu près dans le financement de 1 000 $ ; si le mini-PC est cher, le 2e SSD peut
+attendre (sauvegarde sur disque USB en attendant). Les lots 2 et 3 restent dans le budget global de 2 000 €.
+
 ## 2. Étapes d'installation
 
 | Phase | Contenu | Résultat |
