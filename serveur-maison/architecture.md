@@ -343,7 +343,29 @@ le faire faire lors de l'entretien annuel.
   **en temps réel** à Home Assistant, en local.
 - Alternative sans matériel : l'API Enedis (consommation de la veille, via le cloud).
 
+## Intégrations envisagées : Strava, météo, transports, voiture
+
+| Source | Intégration Home Assistant | Ce qu'elle apporte |
+|---|---|---|
+| **Météo** | Météo-France (officielle) | Prévisions, **pluie dans l'heure**, vigilances |
+| **Transports en commun** | Intégration communautaire basée sur l'API PRIM d'Île-de-France Mobilités (si trajets en Île-de-France) | Prochains passages, perturbations sur ses lignes |
+| **Trafic routier** | Waze Travel Time (officielle) | Temps de trajet en voiture en temps réel |
+| **Strava** | Intégration communautaire (HACS) via l'API Strava, avec une appli API Strava à créer | Dernières activités, distances, totaux de la semaine |
+| **Voiture** | Selon la marque (Renault, Tesla, Kia/Hyundai, Peugeot/Citroën… ont des intégrations) | Autonomie, verrouillage, position, charge |
+| **Voiture (toutes marques)** | Appli Home Assistant de l'iPhone : connexion CarPlay ou Bluetooth de la voiture | Savoir quand on part ou arrive en voiture |
+
+### Idées d'automatisations
+- **Briefing du matin** (notification ou Apple TV) : météo, pluie prévue, prochain train, temps de trajet en voiture.
+- **« Pars maintenant »** : notification quand il faut partir pour attraper son train, en tenant compte des perturbations.
+- **Pluie en approche** : alerte avant une sortie vélo ou course, ou si une fenêtre est ouverte (avec un capteur).
+- **Après une activité Strava** : résumé de la semaine, chauffage relancé, lumière et musique au retour.
+- **Arrivée en voiture** : lumières allumées et chauffage relancé dès que la voiture approche.
+- **Voiture** : rappel si elle n'est pas verrouillée le soir, ou si l'autonomie est basse avant un long trajet du lendemain.
+- **Tableau de bord** sur l'Apple TV ou une tablette : météo, transports, activité sportive de la semaine.
+
 ## Questions encore ouvertes
+- Marque et modèle de la voiture ?
+- Trajets habituels (lignes de transport, gare, trajet domicile-travail) ?
 1. ~~Gamme~~ : **Ryzen 7 32 Go validé** (voir [plan.md](plan.md)).
 2. ~~Carte graphique~~ : **RTX 5070 12 Go**.
 3. ~~Chaudière~~ : **ThemaClassic V18/24-LC/1**.
