@@ -110,6 +110,18 @@ Exemples : « mode jeu » (Hue en couleurs, notifications coupées), « mets le 
 | **Home Assistant Voice** (table de nuit) | Domotique à la voix : « bonne nuit », réveil, chauffage | Environ 60 $ |
 Réveil : lumière Hue progressive + playlist Spotify sur l'Era 100.
 
+#### Options détaillées pour la chambre (prix indicatifs)
+
+| Option | Musique (Spotify) | Commande vocale | Home Assistant | Vie privée | Prix indicatif |
+|---|---|---|---|---|---|
+| **Sonos Era 100 + Home Assistant Voice** | ✅ Spotify Connect, bon son | Sonos Voice (musique) + HA Voice local (domotique) | ✅ Officielle, locale | ✅ | Environ 250 € + 60 $ |
+| **Home Assistant Voice + petite enceinte filaire** | 🟡 Via Music Assistant (pas de Spotify Connect direct) | ✅ 100 % local, pour tout | ✅ Native | ✅✅ | Environ 60 $ + 50 à 100 € |
+| **Google Nest Audio / enceinte Google Home** | ✅ Spotify Connect | Google Assistant (cloud) pour tout | 🟡 Son local via Cast ; commandes vocales HA via le cloud | ❌ | Environ 60 à 120 € |
+| Amazon Echo | ✅ Spotify | Alexa (cloud) | 🟡 Via le cloud | ❌ | Environ 50 à 120 € |
+| HomePod mini | ❌ Pas de Spotify intégré | Siri | 🟡 | ✅ | Environ 100 € |
+
+Pour une chambre : bouton de coupure du micro, mode nuit (volume limité le soir), réveil Hue + musique.
+
 ### Salon
 | Matériel | Rôle | Prix indicatif |
 |---|---|---|
