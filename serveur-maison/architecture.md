@@ -252,7 +252,9 @@ Il n'est **pas** le serveur 24 h/24, mais il sert de **machine IA à la demande*
 - **Ollama pour Windows** installé en natif (utilise directement la carte graphique), avec écoute
   sur le réseau local (variable `OLLAMA_HOST=0.0.0.0`) et une règle du pare-feu Windows.
 - **Wake-on-LAN** activé dans le BIOS et la carte réseau Windows : le serveur ou l'iPhone allume le PC
-  à distance. (Fonctionne en Ethernet ; à tester si le lien TP-Link est un adaptateur CPL.)
+  à distance. Le lien est un kit CPL TP-Link TL-PA7017P (AV1000, port Gigabit, prise intégrée) :
+  le CPL transporte le paquet de réveil comme un câble, à confirmer par un test. Débit réel attendu
+  de quelques centaines de Mb/s, largement suffisant pour l'IA (du texte).
 - Ajouté à **Tailscale** pour être joignable aussi depuis l'extérieur.
 - Pendant une partie, l'IA est déchargée de la carte graphique (pas de conflit avec le jeu).
 - Windows n'est pas activé : aucun impact sur Ollama, Tailscale ou le Wake-on-LAN. Vérifier dans
