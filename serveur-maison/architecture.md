@@ -244,7 +244,21 @@ chaudière directement depuis Home Assistant. Le modèle exact de chaudière con
 En attendant l'achat, l'ordinateur existant peut servir de **labo d'apprentissage**
 (Docker, Home Assistant en test, premiers essais d'IA) sans rien acheter.
 
+## Décision : PC gaming = machine IA à la demande
+
+Le PC (sous Windows, sur le bureau, relié en Ethernet via un équipement TP-Link) reste le PC de jeu.
+Il n'est **pas** le serveur 24 h/24, mais il sert de **machine IA à la demande** :
+
+- **Ollama pour Windows** installé en natif (utilise directement la carte graphique), avec écoute
+  sur le réseau local (variable `OLLAMA_HOST=0.0.0.0`) et une règle du pare-feu Windows.
+- **Wake-on-LAN** activé dans le BIOS et la carte réseau Windows : le serveur ou l'iPhone allume le PC
+  à distance. (Fonctionne en Ethernet ; à tester si le lien TP-Link est un adaptateur CPL.)
+- Ajouté à **Tailscale** pour être joignable aussi depuis l'extérieur.
+- Pendant une partie, l'IA est déchargée de la carte graphique (pas de conflit avec le jeu).
+
+**Le serveur 24 h/24 sera donc un mini-PC à acheter**, à côté de la box.
+
 ## Questions encore ouvertes
-1. L'ordinateur existant sert-il au quotidien (jeu, travail) ? Sous quel système (Windows ?) ?
+1. Gamme du mini-PC : Intel N150 16 Go (économique) ou Ryzen 7 32 Go (confortable pour Proxmox) ?
 2. Modèle exact de la carte graphique (ex. RTX 3060, RTX 4070) ?
 3. Modèle exact de la chaudière (étiquette) ?
