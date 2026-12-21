@@ -130,6 +130,33 @@ Pour une chambre : bouton de coupure du micro, mode nuit (volume limité le soir
 | **Home Assistant Voice** | Commande vocale locale : « mode cinéma », « pause », lumières | Environ 60 $ |
 Sans rien acheter : la **télécommande Siri de l'Apple TV** pilote aussi les lumières et scènes via HomeKit Bridge.
 
+#### Détails pour le salon
+
+**Son de la TV et de l'Apple TV vers la Devialet**
+| Branchement | Avantages | Limites |
+|---|---|---|
+| **Câble optique** TV → Devialet | Simple, fiable, sans décalage, tous les appareils branchés à la TV | Le volume se règle avec la télécommande Devialet ou Home Assistant |
+| **AirPlay** Apple TV → Devialet | Sans câble, l'Apple TV compense le décalage image/son | Seulement le son de l'Apple TV |
+
+**Une ou deux Devialet ?**
+- Une seule : très bien pour la musique et les films.
+- Deux en **paire stéréo** (gauche/droite de la TV) : vraie scène sonore pour les films et les jeux.
+  À vérifier : les deux doivent être de la même génération pour s'appairer.
+
+**Contrôle vocal**
+| Option | Ce que ça permet | Prix indicatif |
+|---|---|---|
+| **Home Assistant Voice** (recommandé) | « Mode cinéma », « pause », « joue ma playlist sur la Devialet », lumières, chauffage, en local | Environ 60 $ |
+| Télécommande Siri de l'Apple TV (déjà possédée) | Lumières et scènes via HomeKit Bridge, recherche de films | Gratuit |
+
+**Automatisations salon**
+- **Mode cinéma** : un film démarre sur l'Apple TV → Hue tamisées, Devialet sur l'entrée TV, notifications en silencieux.
+- **Pause intelligente** : on met en pause → lumières douces ; on relance → elles se re-tamisent.
+- **Musique d'accueil** : en rentrant le soir, une playlist Spotify démarre à faible volume (désactivable).
+- **Annonces** sur la Devialet (« la lessive est finie »), sauf pendant un film.
+
+**En attendant la réparation** : le son passe par la TV, et tout le reste (Hue, scènes, voix) fonctionne déjà.
+
 ### Multiroom
 **Music Assistant** regroupe Devialet, Sonos et enceintes du bureau : la même playlist Spotify dans toutes
 les pièces, ou la musique qui suit d'une pièce à l'autre.
