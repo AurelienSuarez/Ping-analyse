@@ -177,7 +177,7 @@ chiffrée hors site. Budget : environ **300 à 450 €** disques compris.
 
 # Partie 3 : questionnaire pour cadrer le projet
 
-Les réponses et l'architecture proposée sont dans [architecture.md](architecture.md), le plan d'action dans [plan.md](plan.md).
+Les réponses et l'architecture proposée sont dans [architecture.md](architecture.md), le plan d'action dans [plan.md](plan.md), les idées d'améliorations dans [idees.md](idees.md).
 
 ### 🎯 Objectifs
 1. Quelles sont les **3 priorités** dans le catalogue ci-dessus ?
