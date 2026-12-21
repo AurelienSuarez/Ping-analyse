@@ -217,7 +217,34 @@ Chez Saunier Duval et Vaillant, les thermostats connectés de la marque (MiGo, s
 communiquent avec la chaudière via le protocole **eBUS**. Un adaptateur eBUS permet aussi de piloter la
 chaudière directement depuis Home Assistant. Le modèle exact de chaudière confirmera la compatibilité.
 
+## Ordinateur existant
+
+| Composant | Valeur |
+|---|---|
+| Processeur | AMD Ryzen 5 7500F (6 cœurs, 12 threads, sans puce graphique intégrée) |
+| RAM | 32 Go |
+| Carte graphique | 12 Go de mémoire vidéo |
+| Stockage | 1 To (932 Go affichés) |
+
+**Évaluation**
+- **Puissance** : largement suffisante pour tous les services, au niveau d'un mini-PC haut de gamme.
+- **IA locale** : la carte graphique 12 Go est le vrai atout. Elle fait tourner rapidement des modèles
+  de 8 à 14 milliards de paramètres, Whisper, la reconnaissance photo d'Immich et la génération d'images.
+- **Limites pour un serveur 24 h/24** : consommation au repos d'environ 50 à 80 W avec la carte graphique
+  (environ 100 à 150 € d'électricité par an, contre 15 à 30 € pour un mini-PC), tour plus grande
+  et plus chaude pour un meuble TV, et le 7500F ne peut pas démarrer sans carte graphique.
+
+**Stratégie proposée : deux machines complémentaires**
+1. **Petit mini-PC allumé 24 h/24** (Intel N150 16 Go, ou Ryzen 7 en 32 Go pour Proxmox confortable) :
+   Home Assistant, Vaultwarden, AdGuard, Immich, fichiers, site SQY Ping.
+2. **L'ordinateur existant comme machine IA à la demande** : allumé à distance par Wake-on-LAN
+   quand on en a besoin, il fait tourner Ollama sur la carte graphique, appelé par le réseau
+   depuis le mini-PC.
+
+En attendant l'achat, l'ordinateur existant peut servir de **labo d'apprentissage**
+(Docker, Home Assistant en test, premiers essais d'IA) sans rien acheter.
+
 ## Questions encore ouvertes
-1. Caractéristiques de l'ordinateur existant (processeur, RAM, stockage, type de machine) ?
-2. Modèle exact de la chaudière (étiquette) ?
-3. Choix final de la première machine.
+1. L'ordinateur existant sert-il au quotidien (jeu, travail) ? Sous quel système (Windows ?) ?
+2. Modèle exact de la carte graphique (ex. RTX 3060, RTX 4070) ?
+3. Modèle exact de la chaudière (étiquette) ?
