@@ -116,9 +116,49 @@ Les quatre premiers usages tournent très bien sur le profil « équilibré ». 
 | Nextcloud ou Seafile | Fichiers |
 | Infuse ou Swiftfin (Apple TV, iPhone) | Médias Jellyfin |
 
+## Réponses complémentaires (21/12/2026)
+
+| Sujet | Réponse |
+|---|---|
+| Téléphone | iPhone |
+| Chauffage | Type inconnu, à vérifier |
+| Photos et vidéos | 100 à 500 Go |
+| Matériel | Question : un Mac mini peut-il convenir ? IA sérieuse intéressante selon le prix |
+
+## Prix relevés (mi-décembre 2026, à revérifier avant achat)
+
+| Machine | Prix relevé |
+|---|---|
+| Mac mini M6 16 Go / 256 Go | Environ 863 € en promo (1 049 € chez Apple) |
+| Mac mini M6 16 Go / 512 Go | 1 269 € chez Apple |
+| Mac mini M5 Pro 24 Go / 512 Go | 1 999 € chez Apple |
+| Mini-PC Ryzen AI Max+ 395, 128 Go | Environ 3 300 à 4 000 $ (le prix de la RAM a fortement augmenté) |
+
+Sources : [labonneconfig.fr](https://labonneconfig.fr/ordinateurs/apple/mac-mini),
+[stephanelarue.com](https://stephanelarue.com/mac-mini-m6-amazon-fait-tomber-le-prix-a-863-e-186-e-sous-le-tarif-dapple/),
+[computingforgeeks.com](https://computingforgeeks.com/mini-pc-prices/),
+[storagediskprices.com](https://storagediskprices.com/ryzen-ai-max-395-mini-pc/).
+
+## Mac mini comme serveur maison
+
+**Points forts**
+- Très silencieux, consomme peu, compact : idéal dans le meuble TV.
+- Excellent pour l'IA locale grâce à la mémoire unifiée (Ollama tourne nativement avec accélération GPU).
+- macOS : pas besoin d'apprendre Linux pour l'administration de base.
+- Docker Desktop fonctionne bien, et Home Assistant OS peut tourner dans une VM (UTM).
+
+**Points faibles**
+- **Pas de Proxmox** sur Apple Silicon : l'option « puissante » devient macOS + Docker Desktop + VM Home Assistant.
+- Docker tourne dans une VM Linux : Ollama doit être installé en natif (pas en conteneur) pour profiter du GPU.
+- Le passage d'un dongle USB Zigbee à une VM est délicat : prendre un coordinateur **Ethernet** (ex. SMLIGHT SLZB-06).
+- Stockage interne cher chez Apple : prévoir un **SSD externe** (boîtier USB4/Thunderbolt) pour les données.
+- macOS est moins pensé pour tourner sans écran 24 h/24 : réglages à faire (redémarrage auto après coupure, ouverture de session auto, pas de veille).
+
+**Verdict** : bon choix pour un débutant Linux qui veut de l'IA locale, à condition de prendre
+**au moins 24 à 32 Go de mémoire**. 16 Go suffisent pour les services, mais pas pour faire tourner
+Home Assistant, Docker et de l'IA en même temps.
+
 ## Questions encore ouvertes
-1. Téléphone iPhone ou Android ?
-2. Type de chauffage : électrique, gaz individuel, collectif ?
-3. Volume actuel de photos (iCloud, Google Photos) ?
-4. La deuxième personne doit-elle avoir ses propres comptes (photos, mots de passe) ?
-5. Profil matériel : équilibré ou IA sérieuse ?
+1. Type de chauffage (électrique, gaz individuel, collectif) ?
+2. La deuxième personne doit-elle avoir ses propres comptes (photos, mots de passe) ?
+3. Choix final du matériel : Mac mini ou mini-PC Linux ?
