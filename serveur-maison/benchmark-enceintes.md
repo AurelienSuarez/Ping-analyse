@@ -60,3 +60,16 @@
 | Chambre ou cuisine | **HomePod mini** (Siri, réveil musical) ou **Sonos Era 100** (meilleure intégration) |
 | Assistant vocal | **Home Assistant Voice** (local, avec la RTX 5070) |
 | Plus tard, petit budget | **Streamer WiiM** sur une enceinte existante |
+
+## Avec Spotify (service utilisé)
+
+- **Spotify Connect** : lancer la musique depuis l'appli Spotify directement sur l'enceinte, sans passer
+  par le téléphone. Pris en charge par Sonos, Devialet, WiiM, Bluesound, HEOS, Google Cast, Marshall Wi-Fi.
+- **HomePod** : **pas de Spotify intégré**, seulement en AirPlay depuis l'iPhone, et Siri ne peut pas
+  lancer Spotify sur le HomePod. Moins intéressant avec Spotify.
+- **Home Assistant** : intégration Spotify officielle (compte Premium) pour piloter les enceintes
+  Spotify Connect, et Music Assistant avec Spotify comme source (Premium requis).
+
+**Recommandation mise à jour** : pour la chambre ou la cuisine, **Sonos Era 100** plutôt qu'un HomePod mini
+(Spotify Connect natif + meilleure intégration Home Assistant). La Devialet reste au salon (Spotify Connect).
+
