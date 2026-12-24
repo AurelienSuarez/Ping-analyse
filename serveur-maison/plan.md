@@ -27,6 +27,23 @@ trouvées en France datent de 2025
 [plangourou.com](https://plangourou.com/mini-pc-gmktec-k8-plus-amd-ryzen-7-8845hs-32-go-ram-ddr5-ssd-1-to-radeon-780m-oculink-windows-11-pro-a-59996-e-bonplan-860/)).
 **Le mini-PC seul risque de prendre presque tout le budget.**
 
+### Recommandation (24/12/2026)
+
+1. **Beelink SER8, Ryzen 7 8845HS, 32 Go, 1 To** : le plus silencieux des trois dans les tests
+   (environ 32 dBA mesurés par PC Perspective), idéal dans le meuble TV. Un seul port 2,5 Gb/s,
+   suffisant pour un serveur unique branché à la box. À prendre s'il est trouvé autour de 1 000 $ ou moins.
+2. **Sinon, GMKtec K8 Plus** : souvent moins cher, 2 ports 2,5 Gb/s et OCuLink, plus évolutif pour un
+   futur cluster ; plus bruyant en mode performance (le laisser en mode équilibré).
+3. Minisforum UM880 Plus : moins recommandé pour le meuble TV (au-delà de 40 dBA en charge dans un test).
+
+Avant de commander : vérifier sur la fiche du vendeur la présence de **2 emplacements M.2 2280**
+et la configuration exacte (32 Go, 1 To).
+
+Sources : [runahomelab.com](https://runahomelab.com/posts/best-mini-pcs-for-proxmox/),
+[starryhope.com](https://www.starryhope.com/minipcs/beelink-vs-gmktec/),
+[TechRadar](https://www.techradar.com/computing/beelink-ser8-mini-pc-review),
+[Notebookcheck](https://www.notebookcheck.net/Beelink-SER8-PC-review-Mac-Mini-inspired-design-with-an-AMD-Ryzen-7-8845HS.857066.0.html).
+
 ### Priorités d'achat
 | Priorité | Article | Quand |
 |---|---|---|
